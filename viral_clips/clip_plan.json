@@ -1,0 +1,70 @@
+{
+  "video": {
+    "url": "https://www.youtube.com/watch?v=bIMSGogGMgc",
+    "title": "Goa Ali En nam Plan ? | Samsameer_insta",
+    "channel": "Samsameer_insta",
+    "channel_url": "https://www.youtube.com/@Samsameerinsta76",
+    "duration": "27:32",
+    "duration_sec": 1652,
+    "language": "kn (Kannada), heavy English code-switching",
+    "source_credit": "Source: Samsameer_insta — “Goa Ali En nam Plan ?” (YouTube)",
+    "timecodes_note": "ALL timecodes below are ESTIMATES derived by proportional mapping of the auto-transcript onto the 27:32 duration. The sandbox could not download the video or official timed captions from YouTube, so exact in/out points and per-cue timings MUST be verified against the real file before posting. Run build_clips.py after supplying the MP4; nudge 'source_start_sec' / 'source_end_sec' in this file if a beat lands off."
+  },
+  "clip_length_sec": 30,
+  "clips": [
+    {
+      "id": "clip1_fan_scooter",
+      "file": "01_fan_scooter_720x1280.mp4",
+      "hook_title": "3 GIRLS, 1 SCOOTER… AND THEY KNEW HIM",
+      "why_it_works": "Highest-engagement behaviour in the transcript: a Kannada creator excitedly recounting being recognized by three girls on a scooter. Pure relatable fan-moment, heavy laughter, instantly clip-able without context.",
+      "source_window_estimated": "~00:03:28 – 00:04:16 (≈208–256 s)",
+      "source_start_sec": 208,
+      "source_end_sec": 256,
+      "srt": "subs/01_fan_scooter.srt",
+      "caption_cues": [
+        {"start": 0.0, "end": 4.2, "en": "Yesterday — I stepped out, full of confidence—", "hl": ["full of confidence"], "rom": "yestarday I was stepping — full light from everybody"},
+        {"start": 4.2, "end": 9.0, "en": "THREE GIRLS. ONE SCOOTER.", "hl": ["THREE GIRLS", "ONE SCOOTER"], "rom": "mūru hudugi… ondu scooter-ralli"},
+        {"start": 9.0, "end": 13.5, "en": "Nanda bhai… you're what about me?", "hl": ["WHAT"], "rom": "nandabhai — nim fan? naa…? what?"},
+        {"start": 13.5, "end": 18.0, "en": "I was like — OH MY GOD.", "hl": ["OH MY GOD"], "rom": "I was like — oh my god!"},
+        {"start": 18.0, "end": 24.0, "en": "They recognized me! Three girls—", "hl": ["recognized"], "rom": "esterday three girls… recognize-mi!"},
+        {"start": 24.0, "end": 30.0, "en": "…and I'm his HUGE fan, apparently.", "hl": ["HUGE fan"], "rom": "I am also your fans — huge fan! Thank you!"}
+      ]
+    },
+    {
+      "id": "clip2_gun_range",
+      "file": "02_27000_all_these_guns_720x1280.mp4",
+      "hook_title": "₹27,000 FOR ALL THESE GUNS — IN GOA?!",
+      "why_it_works": "A wall of real firearms with a price tag is absurd hook fuel: curiosity gap + number-anchor + visual spectacle. Strong retention spike when the total is revealed.",
+      "source_window_estimated": "~00:11:45 – 00:12:35 (≈705–755 s)",
+      "source_start_sec": 705,
+      "source_end_sec": 755,
+      "srt": "subs/02_gun_range.srt",
+      "caption_cues": [
+        {"start": 0.0, "end": 4.5, "en": "There's a place in Goa where you shoot REAL guns—", "hl": ["REAL guns"], "rom": "gun gēmu ādō jagah… Goa-alli ide"},
+        {"start": 4.5, "end": 9.5, "en": "…and HE found it for us.", "hl": ["HE found it"], "rom": "adanna namma Rangu hudhkidhāne"},
+        {"start": 9.5, "end": 15.5, "en": "ALL of these for ₹27,000?!", "hl": ["₹27,000"], "rom": "27000-ke iṣṭellā guns koḍtāre"},
+        {"start": 15.5, "end": 22.0, "en": "Shotgun — ₹3,000.", "hl": ["Shotgun"], "rom": "shot-gun 3000 rupyayi"},
+        {"start": 22.0, "end": 30.0, "en": "Eight guns… one price.", "hl": ["Eight guns"], "rom": "ondu-eraḍu mūru āru ēḻu eṇṭu guns-ge iṣṭu rupee"}
+      ],
+      "alternate_beat": "The '16 LAKH for this revolver' line (≈00:15:38 / ≈939 s) is an even bigger number-hook — swap source_start_sec/end_sec to 925/975 to test that cut instead."
+    },
+    {
+      "id": "clip3_airbnb_filth",
+      "file": "03_28000_airbnb_720x1280.mp4",
+      "hook_title": "₹28,000 GOA AIRBNB… AND IT WAS FILTHY",
+      "why_it_works": "'We paid big money for a disaster' is a universal travel-horror format with built-in outrage + voyeur value. Great comment bait: 'would you stay?'",
+      "source_window_estimated": "~00:20:18 – 00:20:56 (≈1218–1256 s)",
+      "source_start_sec": 1218,
+      "source_end_sec": 1256,
+      "srt": "subs/03_airbnb.srt",
+      "caption_cues": [
+        {"start": 0.0, "end": 4.5, "en": "This Airbnb cost ₹28,000. Two nights.", "hl": ["₹28,000"], "rom": "amount almost 28000 — two nights-ge"},
+        {"start": 4.5, "end": 9.0, "en": "The rating? 3.5 out of 5.", "hl": ["3.5 / 5"], "rom": "rating 3.5/5 ide"},
+        {"start": 9.0, "end": 14.5, "en": "Look at this sofa… FILTHY.", "hl": ["FILTHY"], "rom": "sofa nōḍi — eṣṭu galeejide nōḍi"},
+        {"start": 14.5, "end": 20.0, "en": "The BED is covered in filth.", "hl": ["BED"], "rom": "nōḍi pillow cover nōḍi… full galeejide"},
+        {"start": 20.0, "end": 25.5, "en": "We paid for a premium stay.", "hl": ["premium"], "rom": "ivannu ella nōḍtaane… rating correct-āgi koṭṭidāre"},
+        {"start": 25.5, "end": 30.0, "en": "Refund? We'll see.", "hl": ["Refund"], "rom": "refund kēḷideevi… baruttō, illa? goṭṭilla"}
+      ]
+    }
+  ]
+}
